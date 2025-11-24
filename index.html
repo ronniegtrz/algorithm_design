@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ronnie Gutierrez - About me page.">
+    <meta name="keywords" content="Hardworker">
+    <link rel="stylesheet" href="/style/style.css">
+    <link rel="stylesheet" href="/style/slicknav.css">
+    <title>Ronnie Gutierrez - About Me</title>
+</head>
+<body>
+    <div class="container">
+    <header>
+        <img src="/images/About Me Graphic Header.png" alt=" Ronnie Gutierrez">
+    </header>
+    <nav id="nav_list">
+        <ul>
+            <li id="aboutme"><a href="index.html" style="color: yellow;">About Me</a></li>
+            <li><a href="classwork.html">Classwork</a>
+                <ul>
+                    <li><a href="classwork.html#Intro">Intro to Data Science</a></li>
+                    <li><a href="classwork.html#websitedesign">Website Design</a></li>
+                    <li><a href="classwork.html#geology">Geology</a></li>
+                </ul>
+            </li>
+            <li><a href="projects.html">Projects</a>
+                <ul>
+                    <li><a href="projects.html#67anson">67 Anson St</a></li>
+                    <li><a href="projects.html#WebsiteProject">Website Project</a></li>
+                    <li><a href="projects.html#AiImpact">AI Impact PDF</a></li>
+                </ul>
+            </li>
+            <li><a href="industry_experience.html">Industry Experience</a>
+                <ul>
+                    <li><a href="industry_experience.html#Demolition" >Demolition</a></li>
+                    <li><a href="industry_experience.html#Assistant_Server">Assistant Server</a></li>
+                </ul>
+            </li>
+            <li><a href="accomplishments.html">Accomplishments</a>
+                <ul>
+                    <li><a href="accomplishments.html#HS_Soccer">2022 High School Playoffs</a></li>
+                    <li><a href="accomplishments.html#College">First Generation College</a></li>
+                    <li><a href="accomplishments.html#husky">Raisng a Dog</a></li>
+                </ul>
+            </li>
+        </ul>
+</nav>
+<div id="mobile_menu"></div>
+    <main>
+        <img src="/images/8F4ACB7C-428D-4D61-8C4A-006EF0933C4B_1_105_c.jpeg" alt="About Me - Ronnie Gutierrez" style="width: 150px; height: 150px;"> 
+        <section class="MMC">
+            <h2>Major: Computer Information Systems</h2>
+            <h3>Minor: Undecided</h3>
+            <p>College of Charleston</p>
+            <br>
+            <h4>Mission Statement: I'm currently looking for a job either at-home or in an office or even a job in the labor field. I would like to work and live in place that is more city like but not too crowded. I'm hoping that whatever job I can get a good amount of hours as well as a good amount of pay and friendly environment and multiple resources to learn from.</h4>
+        </section>
+        <div class="boxes">
+            <div>
+                <h4>Skills</h4>
+                <ul>
+                    <li>Billangual</li>
+                    <li>Good with talking to people</li>
+                    <li>Hardworker</li>
+                    <li>Reliable</li>
+                    <li>Fast Worker</li>
+                    <li>Helpful</li>
+                </ul>
+            </div>
+            <div>
+                <h4>My Journey</h4>
+                <p>For the longest time my dream was to become a pro athlete in soccer. Then I started finding out more about technology and our future and wanted to build a career in the tech industry. I've also worked a little of demolition and now I've built interest in both blue collar and white collar jobs.</p>
+            </div>
+            <div>
+                <h4>Fun Facts</h4>
+                <p>A few fun facts about me is that I really enjoy listening to music and playing piano. I'm a pretty active person as well and like to stay in shape so I enjoy going to the gym and playing sports.</p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <br>
+        <p>Contact Email: gutierrezr@g.cofc.edu</p>
+    </footer>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="/scripts/jquery.slicknav.min.js"></script>
+    <script>
+        $(document).ready(function(){
+          $('#nav_list > ul').slicknav({
+            prependTo: "#mobile_menu",     
+          });
+        });
+        </script>
+</body>
+</html>
